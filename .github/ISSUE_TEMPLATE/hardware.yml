@@ -1,0 +1,31 @@
+name: Hardware report
+description: Report one result from a specific hardware configuration.
+title: "[Hardware] "
+body:
+  - type: markdown
+    attributes:
+      value: "Remove serial numbers, unique IDs and account information. Do not attach a raw EFI or a full system report."
+  - type: input
+    id: hardware
+    attributes:
+      label: Laptop model, processor and GPU
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: BIOS, macOS build and OpenCore release
+      description: Use unknown for anything you cannot verify.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Steps and result
+      description: What did you test and what happened? For graphics, include Metal status.
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: Changes since the last successful test

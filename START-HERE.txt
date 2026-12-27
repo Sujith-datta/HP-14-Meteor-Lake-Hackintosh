@@ -1,0 +1,36 @@
+HP 14  |  macOS Tahoe 26.7.5  |  USB to GitHub
+
+1. Extract the whole ZIP to a new folder on your Windows PC, away from the USB.
+   Use a short local path, for example C:\Projects\Tahoe.
+2. You need Python 3.9+ with Tcl/Tk. Git and GitHub CLI are only needed
+   to send the reviewed files directly to GitHub.
+   Python       https://www.python.org/downloads/windows/
+   Git          https://git-scm.com/download/win
+   GitHub CLI   https://cli.github.com/
+3. Plug in the working pendrive. Double-click Start-Here.cmd.
+   Confirm the detected drive or select the folder containing BOOT and OC.
+   If Windows offers to format a drive, cancel. Do not run as administrator.
+4. An Explorer window opens with a review copy. Read docs/REVIEW.md.
+   Check the files for personal information and permission to share them.
+   If unsure, press Enter to stop. Run Start-Here.cmd again to resume.
+5. Choose one of these options after checking the copy.
+   ZIP     Saves EFI-reviewed.zip on the PC. You can attach that file in chat.
+   GITHUB  Creates a private GitHub repository with the reviewed EFI and guide.
+   Type REVIEWED only after checking the copy. For GitHub, sign in using
+   the GitHub CLI browser prompt, confirm your account, then type UPLOAD.
+   Never paste your password, login code or token in chat.
+6. Wait for the verified private repository link. The upload folder is the
+   local Git repository for any future changes. Keep the original USB safe.
+
+For the Tahoe boot procedure read docs/INSTALL.md. The build number
+is optional. The shared configuration has blank identifiers. Do not boot it.
+
+Troubleshooting
+- The launcher reuses an existing review folder. Move that folder outside
+  the project to import from the USB again. It never merges two copies.
+- Already used Accept-Reviewed-EFI.cmd? Use docs/REVIEW.md and GitHub Desktop.
+- If upload stops, check your GitHub account first. A private repository may
+  already exist. Do not overwrite an existing repository. For a partial push,
+  see docs/RELEASE.md. The launcher refuses to replace an existing upload.
+- If the launcher cannot find Git or gh, install them and restart the launcher.
+- To share only the ZIP, no GitHub sign-in or Git installation is needed.

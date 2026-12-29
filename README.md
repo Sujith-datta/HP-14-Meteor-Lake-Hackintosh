@@ -22,17 +22,22 @@ The owner reached the macOS Tahoe 26.7.5 desktop on an HP 14 laptop. The interna
 | OpenCore | Driver comments identify OpenCore 1.0.8 RELEASE (binary version unverified) |
 | Display | Basic output confirmed by owner |
 | Graphics acceleration | **Not working** |
-| Internal keyboard, touchpad, brightness keys | No test results yet |
+| Internal keyboard | Working (owner-reported) |
+| Keyboard backlight | Working (owner-reported) |
+| Touchpad | Working (owner-reported) |
+| Display brightness controls | Working (owner reports remaining features work) |
 | Wi-Fi | Working (owner-reported) |
 | Audio | Working (owner-reported) |
 | Bluetooth | Not working |
-| Microphone | No test results yet |
+| Microphone | Working (owner reports remaining features work) |
 | All USB ports | Working (owner-reported) |
 | Battery reporting | Working (owner-reported) |
 | Sleep and wake | Working reliably (owner-reported) |
-| External display, camera and power management | No test results yet |
+| Power management | Working (owner reports remaining features work, detailed tests not recorded) |
+| External display | Not tested |
+| Camera | Not tested |
 
-These results describe the owner's original USB. A desktop screenshot alone cannot demonstrate graphics acceleration. No other HP model or macOS version has been verified.
+These results describe the owner's original USB. The owner reports that the remaining features work, with the exceptions of Bluetooth and graphics acceleration; external displays and the camera have not been tested. A desktop screenshot alone cannot demonstrate graphics acceleration. No other HP model or macOS version has been verified.
 
 ## EFI and installation
 
@@ -49,6 +54,6 @@ The EFI and its binaries remain private pending a review of redistribution permi
 
 1. Record the exact model, macOS build and OpenCore version.
 2. Compare Graphics/Displays information with what is visible on the internal display. Record Metal support separately from resolution.
-3. Test the remaining unverified devices and investigate Bluetooth using the [test sheet](docs/TESTING.md).
+3. Test the camera and external displays, investigate Bluetooth, and collect detailed evidence for the reported working features using the [test sheet](docs/TESTING.md).
 
 See the [source notes](docs/SOURCES.md) for OpenCore references and third-party credit requirements.

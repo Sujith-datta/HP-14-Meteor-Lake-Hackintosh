@@ -23,8 +23,13 @@ The owner reached the macOS Tahoe 26.7.5 desktop on an HP 14 laptop. The interna
 | Display | Basic output confirmed by owner |
 | Graphics acceleration | **Not working** |
 | Internal keyboard, touchpad, brightness keys | No test results yet |
-| Wi-Fi, Bluetooth, audio and microphone | No test results yet |
-| USB ports, battery reporting, sleep and wake | No test results yet |
+| Wi-Fi | Working (owner-reported) |
+| Audio | Working (owner-reported) |
+| Bluetooth | Not working |
+| Microphone | No test results yet |
+| All USB ports | Working (owner-reported) |
+| Battery reporting | Working (owner-reported) |
+| Sleep and wake | Working reliably (owner-reported) |
 | External display, camera and power management | No test results yet |
 
 These results describe the owner's original USB. A desktop screenshot alone cannot demonstrate graphics acceleration. No other HP model or macOS version has been verified.
@@ -44,6 +49,6 @@ The EFI and its binaries remain private pending a review of redistribution permi
 
 1. Record the exact model, macOS build and OpenCore version.
 2. Compare Graphics/Displays information with what is visible on the internal display. Record Metal support separately from resolution.
-3. Test the remaining devices individually using the [test sheet](docs/TESTING.md).
+3. Test the remaining unverified devices and investigate Bluetooth using the [test sheet](docs/TESTING.md).
 
 See the [source notes](docs/SOURCES.md) for OpenCore references and third-party credit requirements.
